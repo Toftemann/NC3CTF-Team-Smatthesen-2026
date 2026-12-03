@@ -2,28 +2,30 @@
 ### NC3 CTF Christmas competition 2026
 - Tasks completed by Team Smatthesen on https://nc3ctf.dk/
 
-This is the second year that I have personally attended a CTF competition, and these are the task that we have solved.<br />
-Our team ended up completing 46 of the 47 tasks. ![](https://geps.dev/progress/97)
+This is the second year that we are attending as a team for this CTF competition. These are the task that we managed to solve this year. <br />
+Our team ended up completing TBD of the TBD tasks. ![](https://geps.dev/progress/100)
+
+**Disclaimer!** We did use LLM models to solve some of the tasks, to make scripts and to get unstuck.
 
 ### ✒️ Writeups are in Danish
 
 ## ![](https://geps.dev/progress/100) Kom godt i gang
-✅ [Start her]<br />
-✅ [Discord]<br />
-✅ [Julekanin]<br />
-✅ [Ekstra Mange Lag: Intro]<br />
-✅ [Ekstra Mange Lag: Godt Begyndt]<br />
-✅ [Pyntet julebrev]<br />
-✅ [Receptionissen]<br />
-✅ [Digital Julepost]<br />
-✅ [Forsvundet julehilsen]<br />
-✅ [Et spadestik dybere]<br />
-✅ [Julemarked]<br />
-✅ [Certificeret artig]<br />
-✅ [Nisser på flyttefod]<br />
-✅ [Fem gyldne ringe]<br />
-✅ [Den forbudte afdeling]<br />
-✅ [En tungt ansvar]<br />
+✅ [Start her](<Writeups/01. Start her - Solved.md>)<br />
+✅ [Discord](<Writeups/02. Discord - Solved.md>)<br />
+✅ [Julekanin](<Writeups/03. Julekanin - Solved.md>)<br />
+✅ [Ekstra Mange Lag: Intro](<Writeups/04. Ekstra Mange Lag: Intro - Solved.md>)<br />
+✅ [Ekstra Mange Lag: Godt Begyndt](<Writeups/05. Ekstra Mange Lag: Godt Begyndt - Solved.md>)<br />
+✅ [Pyntet julebrev](<Writeups/06. Pyntet julebrev - Solved.md>)<br />
+✅ [Receptionissen](<Writeups/07. Receptionissen - Solved.md>)<br />
+✅ [Digital Julepost](<Writeups/08. Digital Julepost - Solved.md>)<br />
+✅ [Forsvundet julehilsen](<Writeups/09. Forsvundet julehilsen - Solved.md>)<br />
+✅ [Et spadestik dybere](<Writeups/10. Et spadestik dybere - Solved.md>)<br />
+✅ [Julemarked](<Writeups/11. Julemarked - Solved.md>)<br />
+✅ [Certificeret artig](<Writeups/12. Certificeret artig - Solved.md>)<br />
+✅ [Nisser på flyttefod](<Writeups/13. Nisser på flyttefod - Solved.md>)<br />
+✅ [Fem gyldne ringe](<Writeups/14. Fem gyldne ringe - Solved.md>)<br />
+✅ [Den forbudte afdeling](<Writeups/15. Den forbudte afdeling - Solved.md>)<br />
+✅ [En tungt ansvar](<Writeups/16. Et tungt ansvar - Solved.md>)<br />
 
 ## ![](https://geps.dev/progress/100) Forensics
 ✅ [Smugkig]<br />

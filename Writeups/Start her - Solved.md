@@ -23,4 +23,4 @@ NC3{nu_d3t_jul_0g_træet_tænd3s_på_ny}
 Held og lykke! ☃️
 ```
 
-Flag: ```NC3{nu_d3t_jul_0g_træet_tænd3s_på_ny}```
+🏁 **Flag:** ```NC3{nu_d3t_jul_0g_træet_tænd3s_på_ny}```

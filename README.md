@@ -3,8 +3,7 @@
 - Tasks completed by Team Smatthesen on https://nc3ctf.dk/
 
 This is the second year that I have personally attended a CTF competition, and these are the task that we have solved.<br />
-Our team ended up completing 46 of the 47 tasks.
-## ![](https://geps.dev/progress/97)
+Our team ended up completing 46 of the 47 tasks. ![](https://geps.dev/progress/97)
 
 ### ✒️ Writeups are in Danish
 

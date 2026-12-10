@@ -23,6 +23,7 @@ Our team ended up completing TBD of the TBD tasks. ![](https://geps.dev/progress
 ✅ [Julemarked](<Writeups/11. Julemarked - Solved.md>)<br />
 ✅ [Certificeret artig](<Writeups/12. Certificeret artig - Solved.md>)<br />
 ✅ [Nisser på flyttefod](<Writeups/13. Nisser på flyttefod - Solved.md>)<br />
+✅ [Ekstra Mange Lag: 1000 ord](<Writeups/17. Ekstra Mange Lag: 1000 ord - Solved.md>)<br />
 ✅ [Fem gyldne ringe](<Writeups/14. Fem gyldne ringe - Solved.md>)<br />
 ✅ [Den forbudte afdeling](<Writeups/15. Den forbudte afdeling - Solved.md>)<br />
 ✅ [En tungt ansvar](<Writeups/16. Et tungt ansvar - Solved.md>)<br />

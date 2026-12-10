@@ -28,6 +28,17 @@ Our team ended up completing TBD of the TBD tasks. ![](https://geps.dev/progress
 ✅ [Den forbudte afdeling](<Writeups/15. Den forbudte afdeling - Solved.md>)<br />
 ✅ [En tungt ansvar](<Writeups/16. Et tungt ansvar - Solved.md>)<br />
 
+## ![](https://geps.dev/progress/100) Boot2root
+✅ [Santa Claude 1: System prompten]<br />
+✅ [Santa Claude 2: Prosit]<br />
+✅ [Offensiv julelogistik 1: Eksamen]<br />
+✅ [Offensiv julelogistik 2: Gremlin i nisseklæder]<br />
+
+## ![](https://geps.dev/progress/100) Crypto
+✅ [PostNordpolen 2: Skriv under her]<br />
+✅ [PostNordpolen 3: Sikkerhed > Bæredygtihed]<br />
+✅ [Den svageste nisse i kæden]<br />
+
 ## ![](https://geps.dev/progress/100) Forensics
 ✅ [Smugkig]<br />
 ✅ [Støvledans]<br />
@@ -36,31 +47,28 @@ Our team ended up completing TBD of the TBD tasks. ![](https://geps.dev/progress
 ## ![](https://geps.dev/progress/100) Web
 ✅ [Ønskeseddel-Portalen 1: Kontrolrummet]<br />
 ✅ [Ønskeseddel-Portalen 2: Indpakningsmaskinen]<br />
-
-## ![](https://geps.dev/progress/100) OP REDNOSE
-✅ [1: Kun for artige]<br />
-✅ [2: På den grønne gren]<br />
-✅ [3: Kagekrummer]<br />
-✅ [4: Det er det indre, der tæller]<br />
-✅ [5: Rensdyr i fåreklæder]<br />
-✅ [6: Nisser uden grænser]<br />
-✅ [7: Rootolphs sidste kanetur]<br />
+✅ [🎄 Nissernes Trykkeri 🎄 - Del 1: Mester-koden]<br />
+✅ [🎄 Nissernes Trykkeri 🎄 - Del 2: Server-adgang]<br />
 
 ## ![](https://geps.dev/progress/100) Reversing
 ✅ [Nissepost 1: Hvert sekund tæller]<br />
 ✅ [Nissepost 2: Den glemte opdateringsfunktion]<br />
 ✅ [Nissepost 3: CISO-nissens fix]<br />
 
-## ![](https://geps.dev/progress/100) Crypto
-✅ [PostNordpolen 2: Skriv under her]<br />
-✅ [PostNordpolen 3: Sikkerhed > Bæredygtihed]<br />
-✅ [Den svageste nisse i kæden]<br />
+## ![](https://geps.dev/progress/100) OP REDNOSE
+✅ [1: Kun for artige](<Writeups/OP REDNOSE/01. 1: Kun for de artige - Solved.md>)<br />
+✅ [2: På den grønne gren](<Writeups/OP REDNOSE/02. 2: På den grønne gren - Solved.md>)<br />
+✅ [3: Kagekrummer](<Writeups/OP REDNOSE/03. 3: Kagekrummer - Solved.md>)<br />
+✅ [4: Det er det indre, der tæller]<br />
+✅ [5: Rensdyr i fåreklæder]<br />
+✅ [6: Nisser uden grænser]<br />
+✅ [7: Rootolphs sidste kanetur]<br />
 
-## ![](https://geps.dev/progress/100) Boot2root
-✅ [Santa Claude 1: System prompten]<br />
-✅ [Santa Claude 2: Prosit]<br />
-✅ [Offensiv julelogistik 1: Eksamen]<br />
-✅ [Offensiv julelogistik 2: Gremlin i nisseklæder]<br />
+## ![](https://geps.dev/progress/100) OP OMSTILLING
+✅ [1: Lokkemad]<br />
+✅ [2: Banke banke på]<br />
+✅ [3: Gremlin in the middle]<br />
+✅ [4: Hjem til jul]<br />
 
 ## ![](https://geps.dev/progress/66) Pwn
 ✅ [Ønskeliste]<br />

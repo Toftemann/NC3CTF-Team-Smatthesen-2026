@@ -64,16 +64,16 @@ Our team ended up completing TBD of the TBD tasks. ![](https://geps.dev/progress
 ✅ [6: Nisser uden grænser]<br />
 ✅ [7: Rootolphs sidste kanetur]<br />
 
+## ![](https://geps.dev/progress/66) Pwn
+✅ [Ønskeliste]<br />
+✅ [Nordpolens æggejagt]<br />
+❌ [Den gode gamle web server]<br />
+
 ## ![](https://geps.dev/progress/100) OP OMSTILLING
 ✅ [1: Lokkemad]<br />
 ✅ [2: Banke banke på]<br />
 ✅ [3: Gremlin in the middle]<br />
 ✅ [4: Hjem til jul]<br />
-
-## ![](https://geps.dev/progress/66) Pwn
-✅ [Ønskeliste]<br />
-✅ [Nordpolens æggejagt]<br />
-❌ [Den gode gamle web server]<br />
 
 ## ![](https://geps.dev/progress/100) Misc
 ✅ [Strongbox 2.0]<br />

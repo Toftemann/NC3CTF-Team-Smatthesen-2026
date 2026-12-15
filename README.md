@@ -3,7 +3,7 @@
 - Tasks completed by Team Smatthesen on https://nc3ctf.dk/
 
 This is the second year that we are attending as a team for this CTF competition. These are the task that we managed to solve this year. <br />
-Our team ended up completing TBD of the TBD tasks. ![](https://geps.dev/progress/100)
+Our team ended up completing 49 of the 50 tasks. ![](https://geps.dev/progress/98)
 
 **Disclaimer!** We did use LLM models to solve some of the tasks, to make scripts and to get unstuck.
 
